@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KhataVahi — Simple Business Khata | Coming Soon</title>
+  <meta name="description" content="KhataVahi is a fast, simple, offline daily business khata app for small businesses, shops, and freelancers. Track Income, Expense, Cash, Bank & UPI with zero GST hassle." />
+  <link rel="icon" type="image/png" href="assets/khatavahi-icon.png" />
+  <style>
+    :root {
+      --bg: #f3f7fb;
+      --card: #ffffff;
+      --blue: #2374ab;
+      --blue-dark: #16517b;
+      --text: #12263a;
+      --muted: #5c7185;
+      --border: #dce7f2;
+      --green: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, #eaf3fb 0%, var(--bg) 40%, #ffffff 100%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: #e1f0fb;
+      color: var(--blue-dark);
+      border: 1px solid #bfdcf2;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .logo {
+      width: 92px;
+      height: 92px;
+      border-radius: 20px;
+      box-shadow: 0 12px 30px rgba(35, 116, 171, 0.22);
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      font-weight: 800;
+      color: var(--blue-dark);
+      margin-bottom: 6px;
+    }
+    .tagline {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--blue);
+      margin-bottom: 14px;
+    }
+    .lead {
+      max-width: 680px;
+      margin: 0 auto 32px;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+    .preview-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px;
+      box-shadow: 0 20px 55px rgba(18, 38, 58, 0.1);
+      margin: 0 auto 44px;
+      max-width: 940px;
+    }
+    .preview-box img {
+      width: 100%;
+      border-radius: 12px;
+      display: block;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 42px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 18px;
+      text-align: left;
+      box-shadow: 0 6px 20px rgba(18, 38, 58, 0.04);
+    }
+    .card h3 {
+      color: var(--blue-dark);
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 42px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .btn-primary {
+      background: var(--blue);
+      color: #fff;
+    }
+    .btn-outline {
+      border: 1px solid #bfdcf2;
+      color: var(--blue-dark);
+      background: #fff;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 22px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="badge">Coming Soon • Free to Start</div><br />
+    <img class="logo" src="assets/khatavahi-icon.png" alt="KhataVahi App Icon" />
+    <h1>KhataVahi</h1>
+    <div class="tagline">Simple Business Khata. Zero Complexity.</div>
+    <p class="lead">
+      A fast, offline desktop app to track daily Income, Expenses, Net Savings,
+      and Money Held across Cash, Bank &amp; UPI — built for small businesses with
+      no heavy GST or complex ERP jargon.
+    </p>
+
+    <div class="preview-box">
+      <img src="assets/khatavahi-preview.jpg" alt="KhataVahi Dashboard Screenshot" />
+    </div>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Simple Daily Khata</h3>
+        <p>Add transactions, transfers &amp; opening balances in seconds — see what came in, went out, and remains.</p>
+      </div>
+      <div class="card">
+        <h3>Visual Reports</h3>
+        <p>Monthly Cash Flow, Expense by Category, Top Spending &amp; Income vs Expenses charts built in.</p>
+      </div>
+      <div class="card">
+        <h3>Multi-Firm &amp; Parties</h3>
+        <p>Switch between firms effortlessly and track customer/supplier balances cleanly.</p>
+      </div>
+      <div class="card">
+        <h3>Offline, Fast &amp; Light</h3>
+        <p>Native desktop speed, local backups, Day &amp; Night mode — your data stays on your own PC.</p>
+      </div>
+    </section>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/Lucifer-993/khatavahi">Star for Release Updates</a>
+      <a class="btn btn-outline" href="https://github.com/Lucifer-993/kuber-x">Need Full GST? Check Kuber X</a>
+    </div>
+
+    <footer>
+      <strong>KhataVahi</strong> &bull; Built by Ashapura Digitals<br />
+      Official Coming Soon preview page. Source code and installers are not hosted in this repository.
+    </footer>
+  </main>
+</body>
+</html>
